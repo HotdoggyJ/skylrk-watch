@@ -169,6 +169,28 @@
     "variants": {},
     "home": null
   },
+  "lightning-charging-cable": {
+    "title": "LIGHTNING CHARGING CABLE",
+    "variants": {
+      "46563323543731": {
+        "title": "FACTORY",
+        "available": false
+      },
+      "46563323576499": {
+        "title": "SUPER BLUE",
+        "available": false
+      },
+      "46563323609267": {
+        "title": "FROG",
+        "available": false
+      },
+      "46563323642035": {
+        "title": "POWDER",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "matterdaddies": {
     "title": null,
     "variants": {},
