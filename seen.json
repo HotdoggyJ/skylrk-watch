@@ -279,6 +279,28 @@
     },
     "home": true
   },
+  "juice-i": {
+    "title": "JUICE",
+    "variants": {
+      "45447734132915": {
+        "title": "SUPER BLUE",
+        "available": false
+      },
+      "45447734165683": {
+        "title": "FROG",
+        "available": false
+      },
+      "45447734198451": {
+        "title": "POWDER",
+        "available": false
+      },
+      "46565528535219": {
+        "title": "FACTORY",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
     "variants": {
