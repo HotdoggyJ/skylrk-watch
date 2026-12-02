@@ -104,10 +104,80 @@
     },
     "home": false
   },
+  "domo": {
+    "title": "DOMO (S) - FROG",
+    "variants": {
+      "45671033372851": {
+        "title": "FROG",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "domo-1": {
     "title": null,
     "variants": {},
     "home": null
+  },
+  "domo-factory": {
+    "title": "DOMO (S) - FACTORY",
+    "variants": {
+      "46444585615539": {
+        "title": "FACTORY GREY",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "domo-m-frog": {
+    "title": "DOMO (M) - FROG",
+    "variants": {
+      "46444675072179": {
+        "title": "FROG",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "domo-m-jet": {
+    "title": "DOMO (M) - JET",
+    "variants": {
+      "46563323314355": {
+        "title": "JET",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "domo-m-powder": {
+    "title": "DOMO (M) - POWDER",
+    "variants": {
+      "46563323347123": {
+        "title": "POWDER",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "domo-puff": {
+    "title": "DOMO (S) - PUFF",
+    "variants": {
+      "46444584304819": {
+        "title": "PUFF",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "domo-spa": {
+    "title": "DOMO (S) - SPA",
+    "variants": {
+      "46444583846067": {
+        "title": "SPA",
+        "available": false
+      }
+    },
+    "home": false
   },
   "glicky-chrome": {
     "title": null,
@@ -168,6 +238,46 @@
     "title": null,
     "variants": {},
     "home": null
+  },
+  "in-ear-wired-earbuds": {
+    "title": "LED IN-EAR WIRED EARBUDS - PAPER",
+    "variants": {
+      "46444586926259": {
+        "title": "PAPER",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "in-ear-wired-earbuds-1": {
+    "title": "LED IN-EAR WIRED EARBUDS - FROG",
+    "variants": {
+      "46444588302515": {
+        "title": "FROG",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "in-ear-wired-earbuds-2": {
+    "title": "LED IN-EAR WIRED EARBUDS - PASTEL",
+    "variants": {
+      "46444593348787": {
+        "title": "PASTEL",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "in-ear-wired-earbuds-3": {
+    "title": "LED IN-EAR WIRED EARBUDS - LAKE",
+    "variants": {
+      "46444595806387": {
+        "title": "LAKE",
+        "available": false
+      }
+    },
+    "home": false
   },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
@@ -504,5 +614,27 @@
     "title": null,
     "variants": {},
     "home": null
+  },
+  "usb-c-charging-cable": {
+    "title": "USB-C CHARGING CABLE",
+    "variants": {
+      "46563323412659": {
+        "title": "FACTORY",
+        "available": false
+      },
+      "46563323445427": {
+        "title": "SUPER BLUE",
+        "available": false
+      },
+      "46563323478195": {
+        "title": "FROG",
+        "available": false
+      },
+      "46563323510963": {
+        "title": "POWDER",
+        "available": false
+      }
+    },
+    "home": false
   }
 }
