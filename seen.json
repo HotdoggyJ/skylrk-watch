@@ -299,7 +299,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
