@@ -105,7 +105,7 @@
     "home": false
   },
   "domo": {
-    "title": "DOMO (S) - FROG",
+    "title": "DOMO (S)",
     "variants": {
       "45671033372851": {
         "title": "FROG",
@@ -120,7 +120,7 @@
     "home": null
   },
   "domo-factory": {
-    "title": "DOMO (S) - FACTORY",
+    "title": "DOMO (S)",
     "variants": {
       "46444585615539": {
         "title": "FACTORY",
@@ -130,7 +130,7 @@
     "home": true
   },
   "domo-m-frog": {
-    "title": "DOMO (M) - FROG",
+    "title": "DOMO (M)",
     "variants": {
       "46444675072179": {
         "title": "FROG",
@@ -140,7 +140,7 @@
     "home": true
   },
   "domo-m-jet": {
-    "title": "DOMO (M) - JET",
+    "title": "DOMO (M)",
     "variants": {
       "46563323314355": {
         "title": "JET",
@@ -150,7 +150,7 @@
     "home": true
   },
   "domo-m-powder": {
-    "title": "DOMO (M) - POWDER",
+    "title": "DOMO (M)",
     "variants": {
       "46563323347123": {
         "title": "POWDER",
@@ -160,7 +160,7 @@
     "home": true
   },
   "domo-puff": {
-    "title": "DOMO (S) - PUFF",
+    "title": "DOMO (S)",
     "variants": {
       "46444584304819": {
         "title": "PUFF",
@@ -170,7 +170,7 @@
     "home": true
   },
   "domo-spa": {
-    "title": "DOMO (S) - SPA",
+    "title": "DOMO (S)",
     "variants": {
       "46444583846067": {
         "title": "SPA",
