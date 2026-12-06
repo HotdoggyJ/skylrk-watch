@@ -48,6 +48,36 @@
     "variants": {},
     "home": null
   },
+  "boxer-brief-3-pack-3": {
+    "title": "BOXER BRIEF 3-PACK",
+    "variants": {
+      "46250970644659": {
+        "title": "MIST,WARMSTONE,ANGEL / XS",
+        "available": false
+      },
+      "46250973757619": {
+        "title": "MIST,WARMSTONE,ANGEL / S",
+        "available": false
+      },
+      "46250973790387": {
+        "title": "MIST,WARMSTONE,ANGEL / M",
+        "available": false
+      },
+      "46250973823155": {
+        "title": "MIST,WARMSTONE,ANGEL / L",
+        "available": false
+      },
+      "46250973855923": {
+        "title": "MIST,WARMSTONE,ANGEL / XL",
+        "available": false
+      },
+      "46250973888691": {
+        "title": "MIST,WARMSTONE,ANGEL / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "bump-case-clear": {
     "title": "BUMP CASE",
     "variants": {
@@ -437,6 +467,66 @@
     "variants": {},
     "home": null
   },
+  "reverse-sweats-2": {
+    "title": "REVERSE SWEATS JOGGER",
+    "variants": {
+      "46250961961139": {
+        "title": "SEA / XS",
+        "available": false
+      },
+      "46250961993907": {
+        "title": "SEA / S",
+        "available": false
+      },
+      "46250962026675": {
+        "title": "SEA / M",
+        "available": false
+      },
+      "46250962059443": {
+        "title": "SEA / L",
+        "available": false
+      },
+      "46250962092211": {
+        "title": "SEA / XL",
+        "available": false
+      },
+      "46250962124979": {
+        "title": "SEA / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "reverse-sweats-4": {
+    "title": "REVERSE SWEATS JOGGER",
+    "variants": {
+      "46639864774835": {
+        "title": "WARMSTONE / XS",
+        "available": false
+      },
+      "46639864807603": {
+        "title": "WARMSTONE / S",
+        "available": false
+      },
+      "46639864840371": {
+        "title": "WARMSTONE / M",
+        "available": false
+      },
+      "46639864873139": {
+        "title": "WARMSTONE / L",
+        "available": false
+      },
+      "46639864905907": {
+        "title": "WARMSTONE / XL",
+        "available": false
+      },
+      "46639864938675": {
+        "title": "WARMSTONE / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "reverse-sweats-cashew": {
     "title": null,
     "variants": {},
@@ -680,6 +770,126 @@
       },
       "45827206643891": {
         "title": "SMOKE / M 15",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "superweight-zip-hoodie": {
+    "title": "SUPERWEIGHT ZIP HOODIE",
+    "variants": {
+      "46639760867507": {
+        "title": "WARMSTONE / XS",
+        "available": false
+      },
+      "46639760900275": {
+        "title": "WARMSTONE / S",
+        "available": false
+      },
+      "46639760933043": {
+        "title": "WARMSTONE / M",
+        "available": false
+      },
+      "46639760965811": {
+        "title": "WARMSTONE / L",
+        "available": false
+      },
+      "46639760998579": {
+        "title": "WARMSTONE / XL",
+        "available": false
+      },
+      "46639761031347": {
+        "title": "WARMSTONE / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "superweight-zip-hoodie-berry": {
+    "title": "SUPERWEIGHT ZIP HOODIE",
+    "variants": {
+      "46463013355699": {
+        "title": "BERRY / XS",
+        "available": false
+      },
+      "46463013388467": {
+        "title": "BERRY / S",
+        "available": false
+      },
+      "46463013421235": {
+        "title": "BERRY / M",
+        "available": false
+      },
+      "46463013454003": {
+        "title": "BERRY / L",
+        "available": false
+      },
+      "46463013486771": {
+        "title": "BERRY / XL",
+        "available": false
+      },
+      "46463013519539": {
+        "title": "BERRY / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "superweight-zip-hoodie-fern": {
+    "title": "SUPERWEIGHT ZIP HOODIE",
+    "variants": {
+      "46463010439347": {
+        "title": "FERN / XS",
+        "available": false
+      },
+      "46463010898099": {
+        "title": "FERN / S",
+        "available": false
+      },
+      "46463010930867": {
+        "title": "FERN / M",
+        "available": false
+      },
+      "46463010963635": {
+        "title": "FERN / L",
+        "available": false
+      },
+      "46463010996403": {
+        "title": "FERN / XL",
+        "available": false
+      },
+      "46463011029171": {
+        "title": "FERN / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
+  "superweight-zip-hoodie-sea": {
+    "title": "SUPERWEIGHT ZIP HOODIE",
+    "variants": {
+      "46250952392883": {
+        "title": "SEA / XS",
+        "available": false
+      },
+      "46250952425651": {
+        "title": "SEA / S",
+        "available": false
+      },
+      "46250952458419": {
+        "title": "SEA / M",
+        "available": false
+      },
+      "46250952491187": {
+        "title": "SEA / L",
+        "available": false
+      },
+      "46250952523955": {
+        "title": "SEA / XL",
+        "available": false
+      },
+      "46250952556723": {
+        "title": "SEA / XXL",
         "available": false
       }
     },
