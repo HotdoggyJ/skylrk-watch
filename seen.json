@@ -304,7 +304,7 @@
     "variants": {
       "46444595806387": {
         "title": "LAKE",
-        "available": true
+        "available": false
       }
     },
     "home": true
@@ -322,7 +322,7 @@
       },
       "45447734198451": {
         "title": "POWDER",
-        "available": true
+        "available": false
       },
       "46565528535219": {
         "title": "FACTORY",
@@ -339,7 +339,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "juice-i-2": {
     "title": "JUICE",
@@ -349,7 +349,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
