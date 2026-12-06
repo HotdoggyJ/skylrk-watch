@@ -139,7 +139,7 @@
     "variants": {
       "45671033372851": {
         "title": "FROG",
-        "available": false
+        "available": true
       }
     },
     "home": true
@@ -332,7 +332,7 @@
       },
       "45447734198451": {
         "title": "POWDER",
-        "available": false
+        "available": true
       },
       "46565528535219": {
         "title": "FACTORY",
