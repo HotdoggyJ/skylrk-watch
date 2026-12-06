@@ -167,7 +167,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "domo-m-jet": {
     "title": "DOMO (M)",
@@ -187,7 +187,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "domo-powder": {
     "title": "DOMO (S)",
@@ -312,7 +312,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "in-ear-wired-earbuds-1": {
     "title": "LED IN-EAR WIRED EARBUDS",
@@ -322,7 +322,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "in-ear-wired-earbuds-2": {
     "title": "LED IN-EAR WIRED EARBUDS",
@@ -342,7 +342,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "juice-i": {
     "title": "JUICE",
