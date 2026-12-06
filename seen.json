@@ -270,9 +270,34 @@
     "home": false
   },
   "hoodie-2": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "HOODIE - SUPER BLUE",
+    "variants": {
+      "46230773006515": {
+        "title": "SUPER BLUE / XS",
+        "available": true
+      },
+      "46230773039283": {
+        "title": "SUPER BLUE / S",
+        "available": true
+      },
+      "46230773072051": {
+        "title": "SUPER BLUE / M",
+        "available": true
+      },
+      "46230773104819": {
+        "title": "SUPER BLUE / L",
+        "available": true
+      },
+      "46230773137587": {
+        "title": "SUPER BLUE / XL",
+        "available": true
+      },
+      "46230773170355": {
+        "title": "SUPER BLUE / XXL",
+        "available": false
+      }
+    },
+    "home": true
   },
   "hoodie-spot-pine": {
     "title": null,
