@@ -184,7 +184,7 @@
     "variants": {
       "46563323347123": {
         "title": "POWDER",
-        "available": true
+        "available": false
       }
     },
     "home": true
@@ -356,7 +356,7 @@
     "variants": {
       "45671099334835": {
         "title": "MELON",
-        "available": false
+        "available": true
       }
     },
     "home": true
