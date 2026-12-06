@@ -76,7 +76,7 @@
         "available": false
       }
     },
-    "home": false
+    "home": true
   },
   "bump-case-clear": {
     "title": "BUMP CASE",
@@ -142,7 +142,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "domo-1": {
     "title": null,
@@ -157,7 +157,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "domo-m-frog": {
     "title": "DOMO (M)",
@@ -167,7 +167,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "domo-m-jet": {
     "title": "DOMO (M)",
@@ -187,7 +187,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "domo-powder": {
     "title": "DOMO (S)",
@@ -322,7 +322,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "in-ear-wired-earbuds-2": {
     "title": "LED IN-EAR WIRED EARBUDS",
@@ -342,7 +342,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "juice-i": {
     "title": "JUICE",
@@ -364,7 +364,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "juice-i-1": {
     "title": "JUICE",
@@ -384,7 +384,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
