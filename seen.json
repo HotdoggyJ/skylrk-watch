@@ -189,6 +189,16 @@
     },
     "home": true
   },
+  "domo-powder": {
+    "title": "DOMO (S)",
+    "variants": {
+      "45671037829299": {
+        "title": "POWDER",
+        "available": true
+      }
+    },
+    "home": true
+  },
   "domo-puff": {
     "title": "DOMO (S)",
     "variants": {
