@@ -339,7 +339,7 @@
     "variants": {
       "46444595806387": {
         "title": "LAKE",
-        "available": true
+        "available": false
       }
     },
     "home": true
@@ -349,7 +349,7 @@
     "variants": {
       "45447734132915": {
         "title": "SUPER BLUE",
-        "available": false
+        "available": true
       },
       "45447734165683": {
         "title": "FROG",
