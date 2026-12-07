@@ -184,7 +184,7 @@
     "variants": {
       "46563323347123": {
         "title": "POWDER",
-        "available": false
+        "available": true
       }
     },
     "home": true
