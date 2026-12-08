@@ -371,7 +371,7 @@
     "variants": {
       "45671094321331": {
         "title": "CHALK",
-        "available": false
+        "available": true
       }
     },
     "home": true
