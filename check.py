@@ -12,14 +12,44 @@ import requests
 SHOP = "https://skylrk.com"
 SEEN_FILE = "seen.json"
 NTFY_TOPIC = os.environ["NTFY_TOPIC"]
-HEADERS = {"User-Agent": "Mozilla/5.0 (new-item-checker)"}
+# 用一般瀏覽器的身分去抓（店家開始擋非瀏覽器的請求）
+HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"),
+    "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://skylrk.com/",
+}
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+
+
+def fetch(url):
+    """抓一個網址；非 200 時把狀態碼和前 200 字印出來，方便判斷是哪種擋法。"""
+    r = SESSION.get(url, timeout=30)
+    if r.status_code != 200:
+        print(f"{url} 回應 {r.status_code}: {r.text[:200]!r}")
+    r.raise_for_status()
+    return r
 
 
 def get_products():
     """回傳 {代號: {"title": 名稱, "variants": {選項ID: {"title": 選項名稱, "available": 有沒有貨}}}}
     選項 ID 是 Shopify 給每個尺寸/顏色的內部編號，店家換色就算尺寸名稱一樣，ID 也會換。"""
-    r = requests.get(f"{SHOP}/products.json?limit=250", headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    # 先開首頁一次拿 cookie，再抓商品清單；products.json 被擋就改用 collections/all 的版本
+    try:
+        fetch(SHOP)
+    except Exception as e:
+        print("首頁暖身失敗（不一定有影響）:", e)
+    last_err = None
+    for path in ("/products.json?limit=250", "/collections/all/products.json?limit=250"):
+        try:
+            r = fetch(SHOP + path)
+            break
+        except Exception as e:
+            last_err = e
+    else:
+        raise last_err
     return {
         p["handle"]: {
             "title": p["title"],
@@ -35,8 +65,7 @@ def get_products():
 def get_homepage_handles():
     """首頁上出現的商品代號。連結可能是 /products/xxx 或 https://skylrk.com/products/xxx，兩種都認。"""
     try:
-        r = requests.get(SHOP, headers=HEADERS, timeout=30)
-        r.raise_for_status()
+        r = fetch(SHOP)
         return set(re.findall(r'/products/([a-z0-9\-]+)', r.text))
     except Exception as e:
         print("首頁抓取失敗，這輪跳過首頁判斷:", e)
