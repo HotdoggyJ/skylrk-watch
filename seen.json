@@ -349,30 +349,6 @@
       "44948605960371": {
         "title": "CAVE / 2XL",
         "available": false
-      },
-      "44911542501555": {
-        "title": "JELLY / XS",
-        "available": true
-      },
-      "44911542468787": {
-        "title": "JELLY / S",
-        "available": true
-      },
-      "44911542436019": {
-        "title": "JELLY / M",
-        "available": true
-      },
-      "44911542403251": {
-        "title": "JELLY / L",
-        "available": true
-      },
-      "44911542370483": {
-        "title": "JELLY / XL",
-        "available": true
-      },
-      "44911542337715": {
-        "title": "JELLY / 2XL",
-        "available": false
       }
     },
     "home": true
