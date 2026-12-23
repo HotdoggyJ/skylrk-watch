@@ -621,9 +621,34 @@
     "home": null
   },
   "reverse-no-zip-dots": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "NO ZIP - DOTS",
+    "variants": {
+      "45827209134259": {
+        "title": "DOTS / XS",
+        "available": true
+      },
+      "45827209167027": {
+        "title": "DOTS / S",
+        "available": false
+      },
+      "45827209199795": {
+        "title": "DOTS / M",
+        "available": false
+      },
+      "45827209232563": {
+        "title": "DOTS / L",
+        "available": false
+      },
+      "45827209265331": {
+        "title": "DOTS / XL",
+        "available": false
+      },
+      "45827209298099": {
+        "title": "DOTS / XXL",
+        "available": false
+      }
+    },
+    "home": false
   },
   "reverse-sweats": {
     "title": null,
