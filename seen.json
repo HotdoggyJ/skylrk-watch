@@ -326,29 +326,29 @@
   "hoodie": {
     "title": "HOODIE",
     "variants": {
-      "44911542501555": {
-        "title": "JELLY / XS",
+      "44948606124211": {
+        "title": "CAVE / XS",
         "available": true
       },
-      "44911542468787": {
-        "title": "JELLY / S",
+      "44948606091443": {
+        "title": "CAVE / S",
         "available": false
       },
-      "44911542436019": {
-        "title": "JELLY / M",
-        "available": false
-      },
-      "44911542403251": {
-        "title": "JELLY / L",
-        "available": false
-      },
-      "44911542370483": {
-        "title": "JELLY / XL",
-        "available": false
-      },
-      "44911542337715": {
-        "title": "JELLY / 2XL",
+      "44948606058675": {
+        "title": "CAVE / M",
         "available": true
+      },
+      "44948606025907": {
+        "title": "CAVE / L",
+        "available": true
+      },
+      "44948605993139": {
+        "title": "CAVE / XL",
+        "available": true
+      },
+      "44948605960371": {
+        "title": "CAVE / 2XL",
+        "available": false
       }
     },
     "home": false
