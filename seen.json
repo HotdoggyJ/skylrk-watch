@@ -78,6 +78,36 @@
     },
     "home": true
   },
+  "boxy-t-shirt-2": {
+    "title": "BOXY T-SHIRT",
+    "variants": {
+      "45689956073651": {
+        "title": "JET / XS",
+        "available": false
+      },
+      "45689957122227": {
+        "title": "JET / S",
+        "available": false
+      },
+      "45689957154995": {
+        "title": "JET / M",
+        "available": false
+      },
+      "45689957187763": {
+        "title": "JET / L",
+        "available": false
+      },
+      "45689957220531": {
+        "title": "JET / XL",
+        "available": false
+      },
+      "45689957253299": {
+        "title": "JET / XXL",
+        "available": false
+      }
+    },
+    "home": false
+  },
   "bump-case-clear": {
     "title": "BUMP CASE",
     "variants": {
