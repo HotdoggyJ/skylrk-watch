@@ -108,6 +108,60 @@
     },
     "home": false
   },
+  "boxy-t-shirt-copy": {
+    "title": "BOXY T-SHIRT - 3 PACK",
+    "variants": {
+      "45670960038067": {
+        "title": "PAPER / XS",
+        "available": false
+      },
+      "45670960070835": {
+        "title": "PAPER / S",
+        "available": false
+      },
+      "45670960103603": {
+        "title": "PAPER / M",
+        "available": false
+      },
+      "45670960136371": {
+        "title": "PAPER / L",
+        "available": false
+      },
+      "45670960169139": {
+        "title": "PAPER / XL",
+        "available": false
+      },
+      "45670960201907": {
+        "title": "PAPER / XXL",
+        "available": false
+      },
+      "45696139362483": {
+        "title": "JET / XS",
+        "available": true
+      },
+      "45696139395251": {
+        "title": "JET / S",
+        "available": true
+      },
+      "45696139428019": {
+        "title": "JET / M",
+        "available": true
+      },
+      "45696139460787": {
+        "title": "JET / L",
+        "available": true
+      },
+      "45696139493555": {
+        "title": "JET / XL",
+        "available": true
+      },
+      "45696139526323": {
+        "title": "JET / XXL",
+        "available": true
+      }
+    },
+    "home": false
+  },
   "bump-case-clear": {
     "title": "BUMP CASE",
     "variants": {
@@ -308,7 +362,7 @@
       },
       "46230773039283": {
         "title": "SUPER BLUE / S",
-        "available": false
+        "available": true
       },
       "46230773072051": {
         "title": "SUPER BLUE / M",
