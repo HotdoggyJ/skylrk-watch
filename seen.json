@@ -311,7 +311,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "glicky-gloss": {
     "title": "GLICKY - GLOSS",
@@ -331,7 +331,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "hoodie": {
     "title": "HOODIE",
