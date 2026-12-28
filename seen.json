@@ -304,9 +304,14 @@
     "home": false
   },
   "glicky-chrome": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "GLICKY - CHROME",
+    "variants": {
+      "45700206690483": {
+        "title": "CHROME",
+        "available": true
+      }
+    },
+    "home": false
   },
   "glicky-gloss": {
     "title": "GLICKY - GLOSS",
@@ -319,9 +324,14 @@
     "home": false
   },
   "glicky-heat": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "GLICKY - HEAT",
+    "variants": {
+      "45700206756019": {
+        "title": "HEAT",
+        "available": true
+      }
+    },
+    "home": false
   },
   "hoodie": {
     "title": "HOODIE",
