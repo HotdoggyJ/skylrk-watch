@@ -162,6 +162,76 @@
     },
     "home": true
   },
+  "bump-case": {
+    "title": "BUMP CASE",
+    "variants": {
+      "45129356116147": {
+        "title": "SUPER BLUE / IPHONE 17 PRO MAX",
+        "available": true
+      },
+      "45129356083379": {
+        "title": "SUPER BLUE / IPHONE 17 PRO",
+        "available": true
+      },
+      "45129356050611": {
+        "title": "SUPER BLUE / IPHONE 16 PRO MAX",
+        "available": true
+      },
+      "45129356017843": {
+        "title": "SUPER BLUE / IPHONE 16 PRO",
+        "available": true
+      },
+      "45129356247219": {
+        "title": "GOO / IPHONE 17 PRO MAX",
+        "available": false
+      },
+      "45129356214451": {
+        "title": "GOO / IPHONE 17 PRO",
+        "available": true
+      },
+      "45129356181683": {
+        "title": "GOO / IPHONE 16 PRO MAX",
+        "available": true
+      },
+      "45129356148915": {
+        "title": "GOO / IPHONE 16 PRO",
+        "available": true
+      },
+      "45129356378291": {
+        "title": "JELLY / IPHONE 17 PRO MAX",
+        "available": false
+      },
+      "45129356345523": {
+        "title": "JELLY / IPHONE 17 PRO",
+        "available": true
+      },
+      "45129356312755": {
+        "title": "JELLY / IPHONE 16 PRO MAX",
+        "available": true
+      },
+      "45129356279987": {
+        "title": "JELLY / IPHONE 16 PRO",
+        "available": true
+      },
+      "45105718231219": {
+        "title": "CAVE / IPHONE 17 PRO MAX",
+        "available": true
+      },
+      "45105718198451": {
+        "title": "CAVE / IPHONE 17 PRO",
+        "available": true
+      },
+      "45105718165683": {
+        "title": "CAVE / IPHONE 16 PRO MAX",
+        "available": true
+      },
+      "45105718132915": {
+        "title": "CAVE / IPHONE 16 PRO",
+        "available": true
+      }
+    },
+    "home": false
+  },
   "bump-case-clear": {
     "title": "BUMP CASE",
     "variants": {
