@@ -1028,7 +1028,7 @@
     "variants": {
       "45557756756147": {
         "title": "PUNCH",
-        "available": true
+        "available": false
       }
     },
     "home": true
