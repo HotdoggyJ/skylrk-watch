@@ -665,6 +665,36 @@
     "variants": {},
     "home": null
   },
+  "no-zip-hoodie-2": {
+    "title": "NO ZIP HOODIE",
+    "variants": {
+      "46073673711795": {
+        "title": "NAVY / XS",
+        "available": true
+      },
+      "46073675645107": {
+        "title": "NAVY / S",
+        "available": true
+      },
+      "46073675677875": {
+        "title": "NAVY / M",
+        "available": true
+      },
+      "46073675710643": {
+        "title": "NAVY / L",
+        "available": true
+      },
+      "46073675743411": {
+        "title": "NAVY / XL",
+        "available": true
+      },
+      "46073675776179": {
+        "title": "NAVY / XXL",
+        "available": true
+      }
+    },
+    "home": false
+  },
   "no-zip-hoodie-cashew": {
     "title": null,
     "variants": {},
@@ -731,9 +761,82 @@
     "home": true
   },
   "reverse-sweats": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "REVERSE SWEATS",
+    "variants": {
+      "45129534505139": {
+        "title": "POWDER / XS",
+        "available": true
+      },
+      "45129534537907": {
+        "title": "POWDER / S",
+        "available": true
+      },
+      "45129534570675": {
+        "title": "POWDER / M",
+        "available": true
+      },
+      "45129534603443": {
+        "title": "POWDER / L",
+        "available": true
+      },
+      "45129534636211": {
+        "title": "POWDER / XL",
+        "available": true
+      },
+      "45129534668979": {
+        "title": "POWDER / 2XL",
+        "available": true
+      },
+      "45174368075955": {
+        "title": "CAVE / XS",
+        "available": true
+      },
+      "45174368108723": {
+        "title": "CAVE / S",
+        "available": true
+      },
+      "45174368141491": {
+        "title": "CAVE / M",
+        "available": true
+      },
+      "45174368174259": {
+        "title": "CAVE / L",
+        "available": true
+      },
+      "45174368207027": {
+        "title": "CAVE / XL",
+        "available": true
+      },
+      "45174368239795": {
+        "title": "CAVE / 2XL",
+        "available": true
+      },
+      "45230494679219": {
+        "title": "BLOOH / XS",
+        "available": true
+      },
+      "45230494711987": {
+        "title": "BLOOH / S",
+        "available": true
+      },
+      "45230494744755": {
+        "title": "BLOOH / M",
+        "available": true
+      },
+      "45230494777523": {
+        "title": "BLOOH / L",
+        "available": true
+      },
+      "45230494810291": {
+        "title": "BLOOH / XL",
+        "available": true
+      },
+      "45230494843059": {
+        "title": "BLOOH / 2XL",
+        "available": true
+      }
+    },
+    "home": false
   },
   "reverse-sweats-2": {
     "title": "REVERSE SWEATS JOGGER",
