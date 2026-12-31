@@ -661,9 +661,34 @@
     "home": null
   },
   "new-boxer-short-turn-back-waist-yellow-plaid": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "BOXER SHORT - YELLOW PLAID",
+    "variants": {
+      "45827209429171": {
+        "title": "YELLOW PLAID / XS",
+        "available": false
+      },
+      "45827209461939": {
+        "title": "YELLOW PLAID / S",
+        "available": false
+      },
+      "45827209494707": {
+        "title": "YELLOW PLAID / M",
+        "available": false
+      },
+      "45827209527475": {
+        "title": "YELLOW PLAID / L",
+        "available": false
+      },
+      "45827209560243": {
+        "title": "YELLOW PLAID / XL",
+        "available": false
+      },
+      "45827209593011": {
+        "title": "YELLOW PLAID / XXL",
+        "available": false
+      }
+    },
+    "home": false
   },
   "no-zip-hoodie-2": {
     "title": "NO ZIP HOODIE",
