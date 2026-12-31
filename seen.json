@@ -822,9 +822,14 @@
     "home": null
   },
   "speed-demon": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "SPEED DEMON",
+    "variants": {
+      "45262874443955": {
+        "title": "TREE",
+        "available": true
+      }
+    },
+    "home": false
   },
   "speed-demon-rootbeer": {
     "title": null,
@@ -832,9 +837,14 @@
     "home": null
   },
   "speed-demon-snow-camo": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "SPEED DEMON - SNOW CAMO",
+    "variants": {
+      "46231580344499": {
+        "title": "SNOW CAMO",
+        "available": true
+      }
+    },
+    "home": false
   },
   "sunken-mule": {
     "title": null,
