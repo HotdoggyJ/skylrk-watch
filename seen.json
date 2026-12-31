@@ -401,7 +401,7 @@
         "available": true
       }
     },
-    "home": true
+    "home": false
   },
   "hoodie": {
     "title": "HOODIE",
@@ -455,7 +455,7 @@
         "available": true
       }
     },
-    "home": true
+    "home": false
   },
   "hoodie-2": {
     "title": "HOODIE - SUPER BLUE",
@@ -500,7 +500,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "in-ear-wired-earbuds-1": {
     "title": "LED IN-EAR WIRED EARBUDS",
@@ -530,7 +530,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "juice-i": {
     "title": "JUICE",
@@ -1248,7 +1248,7 @@
         "available": true
       }
     },
-    "home": true
+    "home": false
   },
   "superweight-zip-hoodie-fern": {
     "title": "SUPERWEIGHT ZIP HOODIE",
