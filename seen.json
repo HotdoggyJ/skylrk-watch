@@ -76,7 +76,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "boxy-t-shirt-2": {
     "title": "BOXY T-SHIRT",
@@ -272,7 +272,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "bump-case-smudge": {
     "title": "BUMP CASE",
@@ -485,7 +485,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "hoodie-spot-pine": {
     "title": null,
@@ -530,7 +530,7 @@
         "available": false
       }
     },
-    "home": true
+    "home": false
   },
   "juice-i": {
     "title": "JUICE",
@@ -562,7 +562,7 @@
         "available": true
       }
     },
-    "home": true
+    "home": false
   },
   "juice-i-2": {
     "title": "JUICE",
@@ -572,7 +572,7 @@
         "available": true
       }
     },
-    "home": true
+    "home": false
   },
   "lightning-charging-cable": {
     "title": "LIGHTNING CHARGING CABLE",
@@ -688,7 +688,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "no-zip-hoodie-2": {
     "title": "NO ZIP HOODIE",
@@ -718,7 +718,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "no-zip-hoodie-cashew": {
     "title": null,
@@ -861,7 +861,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "reverse-sweats-2": {
     "title": "REVERSE SWEATS JOGGER",
@@ -1031,7 +1031,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "skullcap-spirit": {
     "title": null,
@@ -1075,7 +1075,7 @@
         "available": true
       }
     },
-    "home": false
+    "home": true
   },
   "sunken-mule": {
     "title": null,
