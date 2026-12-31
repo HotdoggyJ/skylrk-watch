@@ -1024,9 +1024,14 @@
     "home": null
   },
   "skullcap-punch": {
-    "title": null,
-    "variants": {},
-    "home": null
+    "title": "SKULLCAP",
+    "variants": {
+      "45557756756147": {
+        "title": "PUNCH",
+        "available": true
+      }
+    },
+    "home": false
   },
   "skullcap-spirit": {
     "title": null,
