@@ -517,7 +517,7 @@
     "variants": {
       "46444593348787": {
         "title": "PASTEL",
-        "available": false
+        "available": true
       }
     },
     "home": true
@@ -527,7 +527,7 @@
     "variants": {
       "46444595806387": {
         "title": "LAKE",
-        "available": false
+        "available": true
       }
     },
     "home": true
