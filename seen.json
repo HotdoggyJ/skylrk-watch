@@ -378,7 +378,7 @@
     "variants": {
       "45700206690483": {
         "title": "CHROME",
-        "available": true
+        "available": false
       }
     },
     "home": true
