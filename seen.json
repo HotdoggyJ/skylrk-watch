@@ -790,7 +790,7 @@
     "variants": {
       "45129534505139": {
         "title": "POWDER / XS",
-        "available": false
+        "available": true
       },
       "45129534537907": {
         "title": "POWDER / S",
